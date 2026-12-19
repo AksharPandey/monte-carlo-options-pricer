@@ -40,6 +40,6 @@ numpy, matplotlib, yfinance (plus pandas if you use it in `Vol_calc.py`)
 - European options only; the price is not compared against a closed-form solution yet
 
 ## Planned
-- Validate against the Black-Scholes formula
+- Validate against the Black-Scholes formula (Done)
 - Add standard error and confidence intervals
 - Price path-dependent options (Asian, barrier)
